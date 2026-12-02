@@ -1,0 +1,127 @@
+[meta]
+name        = "macOS"
+description = "macOS Spotlight and Raycast inspired glass-like launcher layout"
+
+[appearance.layout]
+direction       = "v"
+preview-side    = "right"
+preview-ratio   = 45
+
+[window]
+width           = 680
+height          = 460
+anchor          = ["center"]
+margin          = [0, 0, 0, 0]
+background      = "$surface-container-high"
+border          = { radius = 18, width = 1, color = "$outline" }
+exclusive       = false
+ignore-exclusive = false
+keyboard        = "exclusive"
+font            = { family = "sans-serif" }
+
+[widget.input]
+font            = { size = 20, weight = "normal" }
+color           = "$on-surface"
+placeholder     = { text = "Spotlight Search", color = "$outline" }
+background      = "#00000000"
+border          = { radius = 0, width = 0, color = "#00000000" }
+caret           = { width = 2.0, color = "$primary" }
+selection       = { background = "$primary-container", color = "$on-primary-container" }
+padding         = [18, 20, 18, 20]
+align           = "left"
+
+[widget.input.prompt]
+enable          = true
+text            = "🔍"
+side            = "left"
+font            = { size = 18, weight = "normal" }
+color           = "$primary"
+background      = "#00000000"
+border          = { radius = 0, width = 0, color = "#00000000" }
+padding         = [18, 0, 18, 20]
+
+[widget.results]
+direction       = "v"
+margin          = [4, 0, 0, 0]
+padding         = [8, 12, 8, 12]
+gap             = 4
+background      = "#00000000"
+border          = { radius = 12, width = 0, color = "#00000000" }
+scroll          = "follow"
+reverse         = false
+
+[widget.results.scrollbar]
+enable          = true
+
+[widget.results.scrollbar.track]
+width           = 5
+color           = "$surface-container"
+padding         = [0]
+margin          = [0]
+radius          = 3
+
+[widget.results.scrollbar.thumb]
+color           = "$primary"
+radius          = 3
+
+[widget.results.item]
+icon            = { size = 26, gap = 14, enable = true }
+comment         = true
+highlight       = true
+direction       = "v"
+
+[widget.results.item.default]
+align           = "left"
+font            = { size = 15, weight = "normal" }
+color           = "$on-surface"
+background      = "#00000000"
+border          = { radius = 10, width = 0, color = "#00000000" }
+padding         = [10, 14, 10, 14]
+margin          = [0]
+comment         = { font = { size = 12, weight = "normal" }, color = "$on-surface-variant" }
+highlight       = { font = { size = 15, weight = "bold" }, color = "$primary" }
+
+[widget.results.item.selected]
+color           = "$on-primary"
+background      = "$primary"
+border          = { radius = 10, width = 0, color = "$primary" }
+comment         = { font = { size = 12, weight = "normal" }, color = "$on-primary" }
+highlight       = { font = { size = 15, weight = "bold" }, color = "$on-primary" }
+
+[widget.preview]
+enable          = true
+direction       = "v"
+padding         = [50, 20, 20, 20]
+margin          = [0]
+background      = "#00000000"
+gap             = { v = 10, h = 10 }
+
+[widget.preview.image]
+enable          = true
+size            = 120
+
+[widget.preview.name]
+enable          = true
+font            = { size = 18, weight = "bold" }
+color           = "$on-surface"
+
+[widget.preview.name.icon]
+enable          = true
+size            = 18
+fallback        = true
+
+[widget.preview.comment]
+enable          = true
+font            = { size = 13, weight = "normal" }
+color           = "$on-surface-variant"
+
+[widget.results.count]
+enable          = true
+format          = "{count} Results"
+font            = { size = 11, weight = "normal" }
+color           = "$outline"
+align           = "right"
+padding         = [4, 12, 4, 12]
+
+[widget.clock]
+enable          = false

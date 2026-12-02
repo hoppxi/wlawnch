@@ -1,0 +1,103 @@
+[meta]
+name        = "Rofi dmenu"
+description = "Classic Linux rofi / dmenu launcher style with crisp borders and minimal footprint"
+
+[appearance.layout]
+direction       = "v"
+preview-side    = "right"
+preview-ratio   = 30
+
+[window]
+width           = 540
+height          = 320
+anchor          = ["center"]
+margin          = [0, 0, 0, 0]
+background      = "$surface"
+border          = { radius = 4, width = 2, color = "$primary" }
+exclusive       = false
+ignore-exclusive = false
+keyboard        = "exclusive"
+font            = { family = "monospace" }
+
+[widget.input]
+font            = { size = 15, weight = "normal" }
+color           = "$on-surface"
+placeholder     = { text = "type to filter...", color = "$outline" }
+background      = "$surface-container-low"
+border          = { radius = 2, width = 1, color = "$outline-variant" }
+caret           = { width = 2.0, color = "$primary" }
+selection       = { background = "$primary", color = "$on-primary" }
+padding         = [8, 12, 8, 12]
+align           = "left"
+
+[widget.input.prompt]
+enable          = true
+text            = "run:"
+side            = "left"
+font            = { size = 15, weight = "bold" }
+color           = "$primary"
+background      = "#00000000"
+border          = { radius = 0, width = 0, color = "#00000000" }
+padding         = [8, 0, 8, 12]
+
+[widget.results]
+direction       = "v"
+margin          = [4, 0, 0, 0]
+padding         = [4, 4, 4, 4]
+gap             = 2
+background      = "#00000000"
+border          = { radius = 0, width = 0, color = "#00000000" }
+scroll          = "follow"
+reverse         = false
+
+[widget.results.scrollbar]
+enable          = true
+
+[widget.results.scrollbar.track]
+width           = 4
+color           = "$surface-container-low"
+padding         = [0]
+margin          = [0]
+radius          = 2
+
+[widget.results.scrollbar.thumb]
+color           = "$primary"
+radius          = 2
+
+[widget.results.item]
+icon            = { size = 20, gap = 10, enable = true }
+comment         = true
+highlight       = true
+direction       = "v"
+
+[widget.results.item.default]
+align           = "left"
+font            = { size = 14, weight = "normal" }
+color           = "$on-surface"
+background      = "#00000000"
+border          = { radius = 2, width = 0, color = "#00000000" }
+padding         = [6, 10, 6, 10]
+margin          = [0]
+comment         = { font = { size = 11, weight = "normal" }, color = "$outline" }
+highlight       = { font = { size = 14, weight = "bold" }, color = "$primary" }
+
+[widget.results.item.selected]
+color           = "$on-primary"
+background      = "$primary"
+border          = { radius = 2, width = 0, color = "$primary" }
+comment         = { font = { size = 11, weight = "normal" }, color = "$on-primary" }
+highlight       = { font = { size = 14, weight = "bold" }, color = "$on-primary" }
+
+[widget.preview]
+enable          = false
+
+[widget.results.count]
+enable          = true
+format          = "({count})"
+font            = { size = 11, weight = "normal" }
+color           = "$outline"
+align           = "right"
+padding         = [2, 8, 2, 8]
+
+[widget.clock]
+enable          = false
